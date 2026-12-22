@@ -13,6 +13,9 @@
     ],
   "waiting_room": [
     "waiting_room.mp3"
+    ],
+  "vinyl_hiss": [
+    "vinyl_hiss.mp3"
     ]
 
 }
